@@ -25,11 +25,7 @@ export function mediaUrl(path) {
 
   return `${MEDIA_BASE.replace(/\/+$/, "")}/${cleanPath}`;
 }
-// export function mediaUrl(path) {
-//   if (!path) return '';
-//   if (path.startsWith('http') || path.startsWith('blob:')) return path;
-//   return path;
-// }
+
 
 export function yesNo(value) {
   return Number(value) ? 'Yes' : 'No';
